@@ -1,13 +1,25 @@
-- pergunta: "Como funciona a primeira sessão?"
-  resposta: "A primeira sessão é um momento de escuta e acolhimento. Realizamos uma entrevista inicial (anamnese) para entender suas demandas, expectativas e iniciar um plano terapêutico adequado."
+- pergunta: "Como funciona a primeira conversa?"
+  resposta: "Antes de qualquer sessão, faço uma conversa inicial gratuita, de 10 a 15 minutos, para entender o que você (ou o casal) está vivendo e o que espera da terapia. A partir dela, apresento uma proposta de acompanhamento."
+- pergunta: "Você atende casais?"
+  resposta: "Sim. A terapia de casal é hoje o centro do meu trabalho, online ou presencial em Joinville. Veja como funciona na página [Terapia de Casal](/terapia-de-casal/)."
+- pergunta: "As sessões de casal são sempre com os dois juntos?"
+  resposta: "Não. O acompanhamento combina sessões conjuntas, com os dois, e sessões individuais com cada um. Assim é possível entender a história de cada lado e também o que acontece entre vocês."
+  casal: true
+- pergunta: "E se meu marido (ou minha esposa) não quiser fazer terapia?"
+  resposta: "Acontece com frequência, e não impede o trabalho. É possível começar com quem está disposto a vir, no atendimento individual, e olhar para o seu lugar na relação e para o que está ao seu alcance."
+  casal: true
+- pergunta: "Quanto tempo dura uma sessão?"
+  resposta: "As sessões individuais duram 50 minutos. Na terapia de casal, a sessão conjunta dura de 1h15 a 1h30, e as individuais com cada um, de 50 minutos a 1 hora. A frequência é semanal."
+  casal: true
 - pergunta: "O atendimento é online ou presencial?"
-  resposta: "Atendo nas duas modalidades, como ficar melhor para você. O atendimento presencial é em Joinville."
-- pergunta: "Quantas sessões vou precisar?"
-  resposta: "A quantidade de sessões varia conforme cada pessoa e seus objetivos. Durante os primeiros encontros, avaliamos juntas suas necessidades para definir o melhor caminho terapêutico."
-- pergunta: "Qual o valor das sessões?"
-  resposta: "Os valores variam conforme o plano contratado. Há planos com 4, 8 e 12 sessões. Entre em contato pelo WhatsApp para mais informações."
-- pergunta: "Qual a forma de pagamento?"
-  resposta: "PIX e Cartão de Crédito (com possibilidade de parcelamento)."
-- pergunta: "Como agendar uma sessão?"
-  resposta: "O agendamento é feito de forma simples pelo Whatsapp. Clique no botão “Agendar Sessão” ou [aqui](https://api.whatsapp.com/send?phone=5547996065858&text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o.) para iniciar a conversa diretamente comigo."
-  
+  resposta: "Atendo nas duas modalidades. O atendimento presencial é em Joinville."
+- pergunta: "Quantas sessões são necessárias?"
+  resposta: "Depende de cada pessoa ou casal e do que se quer trabalhar. Os planos são de 8 ou 12 sessões no atendimento individual e de 12 sessões na terapia de casal."
+  casal: true
+- pergunta: "Qual o valor?"
+  resposta: "Os valores variam entre atendimento individual e de casal, e entre online e presencial. Eu informo pelo WhatsApp."
+  casal: true
+- pergunta: "Quais as formas de pagamento?"
+  resposta: "PIX e cartão de crédito, com possibilidade de parcelamento."
+- pergunta: "Como agendar?"
+  resposta: "Pelo WhatsApp, no botão **Agendar conversa inicial**, que aparece em todas as páginas do site."

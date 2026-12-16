@@ -1,15 +1,33 @@
+{{ $grupos := slice
+  (dict "nome" "EMOÇÕES" "itens" (slice "ansiedade" "depressao" "traumas-de-infancia"))
+  (dict "nome" "MATERNIDADE E FASES DA MULHER" "itens" (slice "crises-na-maternidade" "perda-gestacional" "climaterio-e-menopausa"))
+  (dict "nome" "PERDAS E MUDANÇAS" "itens" (slice "luto" "transicoes-de-carreira"))
+}}
 <div class="secao-full tom-a">
-<section id="como-ajudo" class="especialidades">
-  <h2>Como Posso Te Ajudar</h2>
+<section id="individual" class="especialidades">
+  <h2>Atendimento Individual</h2>
   <p class="secao-intro">Cada mulher chega a mim em um momento diferente da sua história. Nem toda dor tem nome antes de ser dita em voz alta. Estes são alguns dos temas que costumo acompanhar, e que talvez ressoem com o que você está vivendo agora.</p>
+  {{ range $grupos }}
+  <p class="relacionado-label grupo-especialidades">{{ .nome }}</p>
   <div class="grid-especialidades">
-    {{ range (where .Site.RegularPages "Section" "especialidades").ByWeight }}
+    {{ range .itens }}
+    {{ with site.GetPage (printf "/especialidades/%s" .) }}
     <div class="card-especialidade">
       <h3>{{ .Title }}</h3>
       <p>{{ .Params.descricao }}</p>
       <a class="leia-mais" href="{{ .RelPermalink }}">LEIA MAIS</a>
     </div>
     {{ end }}
+    {{ end }}
+  </div>
+  {{ end }}
+  <p class="relacionado-label grupo-especialidades">CASAMENTO</p>
+  <div class="grid-especialidades">
+    <div class="card-especialidade">
+      <h3>Quando o casamento pesa e você vem sozinha</h3>
+      <p>Nem sempre os dois estão prontos para buscar ajuda ao mesmo tempo. O trabalho pode começar com quem chega.</p>
+      <a class="leia-mais" href="/terapia-de-casal/#sozinha">LEIA MAIS</a>
+    </div>
   </div>
 </section>
 </div>

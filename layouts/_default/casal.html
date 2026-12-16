@@ -1,0 +1,54 @@
+{{ define "main" }}
+{{ $wa := "https://api.whatsapp.com/send?phone=5547996065858&text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20e%20gostaria%20de%20saber%20sobre%20terapia%20de%20casal." }}
+<div class="secao-full tom-a">
+<section class="pagina-especialidade">
+
+  <aside class="ficha-especialista">
+    <div class="ficha-foto">
+      <img src="/img/cristianezabot.jpg" alt="Cristiane Zabot">
+    </div>
+    <h2 class="ficha-nome">Cristiane Zabot</h2>
+    <p class="ficha-titulo">Psicoterapeuta</p>
+    <p class="ficha-modalidade">{{ .Params.modalidade | default "ONLINE E PRESENCIAL" }}</p>
+    <a class="btn-cta" href="{{ $wa | safeURL }}" target="_blank" rel="noopener">CONVERSAR SOBRE TERAPIA DE CASAL</a>
+  </aside>
+
+  <article class="conteudo-especialidade">
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+
+    {{ $duvidas := where site.Data.duvidas "casal" true }}
+    {{ with $duvidas }}
+    <div class="duvidas-casal">
+      <h3>Dúvidas sobre terapia de casal</h3>
+      {{ range . }}
+      <details class="item-duvida">
+        <summary>{{ .pergunta }}</summary>
+        <p>{{ .resposta | markdownify }}</p>
+      </details>
+      {{ end }}
+    </div>
+    {{ end }}
+
+    {{ $relacionados := where (where site.RegularPages "Section" "artigos") ".Params.especialidade" "relacionamento-conjugal" }}
+    {{ with $relacionados.ByDate.Reverse }}
+    <div class="artigos-relacionados">
+      <p class="relacionado-label">ARTIGOS SOBRE CASAMENTO</p>
+      <ul class="lista-relacionados">
+        {{ range first 4 . }}
+        <li>
+          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+          <p>{{ .Params.descricao }}</p>
+        </li>
+        {{ end }}
+      </ul>
+      <a class="leia-mais" href="/artigos/">TODOS OS ARTIGOS</a>
+    </div>
+    {{ end }}
+
+    <p class="casal-cta-final"><a class="btn-cta" href="{{ $wa | safeURL }}" target="_blank" rel="noopener">AGENDAR CONVERSA INICIAL GRATUITA</a></p>
+  </article>
+
+</section>
+</div>
+{{ end }}

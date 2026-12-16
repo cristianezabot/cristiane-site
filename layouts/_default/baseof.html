@@ -6,7 +6,7 @@
   <meta name="google-site-verification" content="_wQcsnOH_o6Q1x0sfKUqhn_Ty8YgMiThShAYb1Ap8sw" />
 
   <title>{{ if .Params.seotitle }}{{ .Params.seotitle }}{{ else if .IsHome }}{{ .Site.Params.seotitle | default .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
-  <meta name="description" content="{{ with .Params.descricao }}{{ . }}{{ else }}Psicoterapia para mulheres em Joinville e online. Ansiedade, maternidade, luto, transições de carreira e relacionamento conjugal.{{ end }}">
+  <meta name="description" content="{{ with .Params.descricao }}{{ . }}{{ else }}Terapia de casal e individual, online e presencial em Joinville. Escuta e cuidado para o casamento e para cada etapa da vida.{{ end }}">
   <link rel="canonical" href="{{ .Permalink }}">
 
   <link rel="icon" href="/favicon.ico" sizes="any">
@@ -16,8 +16,8 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="{{ .Site.Title }}">
-  <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
-  <meta property="og:description" content="{{ with .Params.descricao }}{{ . }}{{ else }}Psicoterapia para mulheres em Joinville e online. Ansiedade, maternidade, luto, transições de carreira e relacionamento conjugal.{{ end }}">
+  <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Params.seotitle }}{{ else }}{{ .Title }}{{ end }}">
+  <meta property="og:description" content="{{ with .Params.descricao }}{{ . }}{{ else }}Terapia de casal e individual, online e presencial em Joinville. Escuta e cuidado para o casamento e para cada etapa da vida.{{ end }}">
   <meta property="og:url" content="{{ .Permalink }}">
   <meta property="og:image" content="{{ .Site.BaseURL }}img/og-cristianezabot.jpg">
   <meta property="og:image:width" content="1200">
@@ -36,7 +36,11 @@
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "Cristiane Zabot — Psicoterapeuta",
-    "description": "Psicoterapia para mulheres, online e presencial em Joinville.",
+    "description": "Terapia de casal e atendimento individual, online e presencial em Joinville.",
+    "makesOffer": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Terapia de casal", "url": "https://cristianezabot.com.br/terapia-de-casal/" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Psicoterapia individual" } }
+    ],
     "url": "https://cristianezabot.com.br/",
     "image": "https://cristianezabot.com.br/img/cristianezabot.jpg",
     "telephone": "+5547996065858",

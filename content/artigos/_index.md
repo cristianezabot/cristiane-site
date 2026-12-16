@@ -1,5 +1,5 @@
 ---
 title: "Artigos"
-seotitle: "Artigos sobre Psicoterapia para Mulheres — Cristiane Zabot"
-descricao: "Textos sobre ansiedade, maternidade, luto, relacionamento e transições de vida, escritos por Cristiane Zabot, Psicoterapeuta."
+seotitle: "Artigos sobre Casamento e Vida Emocional | Cristiane Zabot"
+descricao: "Textos sobre casamento, ansiedade, maternidade, luto e transições de vida, escritos por Cristiane Zabot, Psicoterapeuta."
 ---

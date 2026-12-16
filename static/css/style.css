@@ -963,3 +963,26 @@ section > h2::after {
   .pagina-palestra { padding: 48px 20px 72px; }
   .grid-palestras { grid-template-columns: 1fr; gap: 36px; }
 }
+
+
+/* ===== Terapia de Casal (dez/2026): colar no FINAL de static/css/style.css ===== */
+
+.hero-botoes { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
+.btn-cta.btn-secundario { background: transparent; color: #556052; border: 1px solid #7A8C6A; }
+.btn-cta.btn-secundario:hover { background: #7A8C6A; color: #F4F1EA; }
+
+.casal-home { text-align: center; }
+.casal-passos { list-style: none; padding: 0; margin: 32px auto 8px; display: flex; flex-wrap: wrap; justify-content: center; gap: 28px 56px; }
+.casal-passos li { display: flex; align-items: center; gap: 12px; font-family: 'Jost', sans-serif; font-weight: 300; color: #556052; }
+.passo-num { font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: #7A8C6A; line-height: 1; }
+.casal-modalidade { font-family: 'Jost', sans-serif; font-size: .75rem; letter-spacing: .2em; color: #7A8C6A; margin: 20px 0 28px; }
+.casal-botoes { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 24px; }
+
+.quem-sou-foto { margin: 28px 0; }
+.quem-sou-foto img { width: 100%; max-width: 640px; height: auto; display: block; margin: 0 auto; }
+.quem-sou-formacao { font-family: 'Jost', sans-serif; font-weight: 300; font-size: .9rem; letter-spacing: .05em; color: #7A8C6A; }
+
+.grupo-especialidades { margin-top: 40px; }
+
+.duvidas-casal { margin-top: 48px; }
+.casal-cta-final { margin-top: 40px; }

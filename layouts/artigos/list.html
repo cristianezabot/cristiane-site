@@ -7,7 +7,6 @@
   <div class="grid-artigos">
     {{ range .Pages.ByDate.Reverse }}
     <article class="card-artigo">
-      {{ with .Date }}{{ $m := index (slice "" "janeiro" "fevereiro" "março" "abril" "maio" "junho" "julho" "agosto" "setembro" "outubro" "novembro" "dezembro") (int (.Format "1")) }}<p class="card-artigo-data">{{ $m }} de {{ .Format "2006" }}</p>{{ end }}
       <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
       <p>{{ .Params.descricao }}</p>
       <a class="leia-mais" href="{{ .RelPermalink }}">LEIA MAIS</a>
