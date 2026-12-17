@@ -46,6 +46,6 @@ Se quiser entender como funciona o acompanhamento nessa fase, escrevi sobre ele 
 
 ### Se isso soa familiar
 
-Muitas mulheres chegam ao consultório sem conseguir dar nome ao que sentem no puerpério. Sabem apenas que algo pesa mais do que deveria, mesmo com tanta gente por perto. Se algo deste texto se parece com o que você está vivendo, podemos conversar.
+Muitas mulheres chegam ao consultório sem conseguir explicar o que sentem no puerpério. Sabem apenas que algo pesa mais do que deveria, mesmo com tanta gente por perto. Se algo deste texto se parece com o que você está vivendo, podemos conversar.
 
 [Conversar comigo pelo WhatsApp](https://api.whatsapp.com/send?phone=5547996065858&text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta.)

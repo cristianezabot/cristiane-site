@@ -986,3 +986,21 @@ section > h2::after {
 
 .duvidas-casal { margin-top: 48px; }
 .casal-cta-final { margin-top: 40px; }
+
+
+/* Botão da ficha lateral dentro da caixa (revisão de voz, dez/2026) */
+@media (min-width: 769px) {
+  .ficha-especialista .btn-cta {
+    display: block;
+    box-sizing: border-box;
+    width: 100% !important;
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 12px;
+    padding-right: 12px;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.5;
+  }
+}

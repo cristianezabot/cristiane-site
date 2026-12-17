@@ -38,6 +38,6 @@ A partir daí, dá para ver em que a sua atenção está sendo gasta, quais tare
 
 ### Se isso soa familiar
 
-Muitas mulheres chegam ao consultório sem saber dar nome ao que sentem. Sabem apenas que estão cansadas de um jeito que o descanso não resolve. Dar nome a isso já é parte do trabalho, e se algo aqui se parece com o seu dia, podemos conversar.
+Muitas mulheres chegam ao consultório sem saber explicar o que sentem. Sabem apenas que estão cansadas de um jeito que o descanso não resolve. Entender isso já é parte do trabalho, e se algo aqui se parece com o seu dia, podemos conversar.
 
 [Conversar comigo pelo WhatsApp](https://api.whatsapp.com/send?phone=5547996065858&text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o.)
