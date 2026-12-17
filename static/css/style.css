@@ -1004,3 +1004,8 @@ section > h2::after {
     line-height: 1.5;
   }
 }
+
+
+/* Artigos de casal na página inicial (dez/2026) */
+.casal-artigos { margin-top: 3.5rem; text-align: left; }
+.casal-artigos .grupo-especialidades:first-child { margin-top: 0; }

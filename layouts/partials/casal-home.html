@@ -1,3 +1,8 @@
+{{ $grupos := slice
+  (dict "nome" "PROCURAR AJUDA" "itens" (slice "16-quando-procurar-terapia-de-casal" "15-terapia-de-casal-salva-casamento" "14-da-para-melhorar-o-casamento-sozinha"))
+  (dict "nome" "O DIA A DIA DO CASAL" "itens" (slice "13-quando-nao-ha-briga-mas-nao-ha-encontro" "12-a-briga-que-sempre-volta-ao-mesmo-ponto" "09-quando-os-filhos-ocupam-todo-o-espaco-do-casal"))
+  (dict "nome" "MOMENTOS DE CRISE" "itens" (slice "11-pensar-em-separacao" "10-depois-de-uma-traicao"))
+}}
 <div class="secao-full tom-b">
 <section id="terapia-de-casal" class="casal-home">
   <h2>Terapia de Casal</h2>
@@ -10,6 +15,25 @@
   <div class="casal-botoes">
     <a class="btn-cta" href="https://api.whatsapp.com/send?phone=5547996065858&text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20e%20gostaria%20de%20saber%20sobre%20terapia%20de%20casal." target="_blank" rel="noopener">QUERO CONVERSAR SOBRE TERAPIA DE CASAL</a>
     <a class="leia-mais" href="/terapia-de-casal/">SAIBA COMO FUNCIONA</a>
+  </div>
+  <div class="casal-artigos">
+  {{ range $grupos }}
+  {{ $nome := .nome }}
+  {{ $paginas := slice }}
+  {{ range .itens }}{{ with site.GetPage (printf "/artigos/%s" .) }}{{ $paginas = $paginas | append . }}{{ end }}{{ end }}
+  {{ with $paginas }}
+  <p class="relacionado-label grupo-especialidades">{{ $nome }}</p>
+  <div class="grid-especialidades">
+    {{ range . }}
+    <div class="card-especialidade">
+      <h3>{{ .Title }}</h3>
+      <p>{{ .Params.descricao }}</p>
+      <a class="leia-mais" href="{{ .RelPermalink }}">LEIA MAIS</a>
+    </div>
+    {{ end }}
+  </div>
+  {{ end }}
+  {{ end }}
   </div>
 </section>
 </div>
