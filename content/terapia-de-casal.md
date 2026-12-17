@@ -10,9 +10,9 @@ aliases:
 
 ## Para o casal que quer voltar a se encontrar
 
-Nenhum casal chega à terapia de um dia para o outro. Antes, costuma haver meses, às vezes anos, de conversas que terminam mal, de silêncios que pesam mais do que as brigas, de uma sensação de que cada um está sozinho dentro da mesma casa.
+Nenhum casal chega à terapia de um dia para o outro. Antes, costuma haver meses, às vezes anos, de conversas que terminam mal, de silêncios que pesam mais do que as brigas e da sensação de que cada um está sozinho dentro da mesma casa.
 
-A terapia de casal é o espaço onde os dois podem olhar para isso juntos, com alguém de fora que escuta os dois lados sem tomar partido. A meta não é voltar ao início da relação, mas construir uma nova forma de estar junto, mais consciente e mais verdadeira.
+A terapia de casal é o lugar onde os dois podem olhar para isso juntos, com alguém de fora que escuta os dois lados sem tomar partido. O objetivo não é voltar ao começo da relação, mas encontrar um jeito novo de estar juntos, em que cada um entende melhor o que sente e o que precisa.
 
 ### Quando vale procurar ajuda
 

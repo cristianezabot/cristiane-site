@@ -1,16 +1,16 @@
 ---
 title: "Climatério e Menopausa"
-seotitle: "Terapia para Climatério e Menopausa — Online"
-descricao: "Transição física e emocional que traz novas perguntas sobre identidade e feminilidade."
+seotitle: "Terapia para Climatério e Menopausa | Online"
+descricao: "Uma transição física e emocional que costuma trazer perguntas novas sobre identidade e feminilidade."
 modalidade: "ONLINE E PRESENCIAL"
 weight: 8
 ---
 
-## Climatério e Menopausa: uma nova fase que também é identidade
+## Climatério e Menopausa: uma fase que mexe com a identidade
 
-O climatério e a menopausa trazem mudanças físicas visíveis, mas o impacto emocional dessa fase costuma ser menos falado. Para muitas mulheres, esse período vem acompanhado de perguntas sobre identidade, feminilidade e um sentimento de perda de uma versão de si mesma que já não volta.
+O climatério e a menopausa trazem mudanças físicas visíveis, mas o impacto emocional dessa fase costuma ser menos falado. Para muitas mulheres, esse período traz perguntas sobre identidade e feminilidade e a sensação de ter perdido uma versão de si mesma que não volta.
 
-Esses sentimentos não são exagero nem fragilidade. São parte real de uma transição importante, que merece ser compreendida e não apenas suportada em silêncio.
+Esses sentimentos não são exagero nem fragilidade. Fazem parte de uma transição importante, que pode ser compreendida em vez de suportada em silêncio.
 
 ### Sinais de que essa fase pede atenção
 
@@ -22,8 +22,8 @@ Esses sentimentos não são exagero nem fragilidade. São parte real de uma tran
 
 ### O que costumo trabalhar em terapia
 
-Ajudo a construir um novo entendimento sobre essa fase, que não seja de perda, mas de transformação. Trabalhamos para que essa mulher se reconecte com sua identidade, sem se prender a uma versão anterior de si mesma.
+Ajudo cada mulher a entender essa fase de outro modo, sem vivê-la apenas como perda. Trabalhamos para que ela se reconheça na fase em que está, sem ficar presa a uma versão anterior de si mesma.
 
 ### Se isso soa familiar
 
-Se essa fase da vida tem trazido mais confusão do que clareza, converse comigo. Esse pode ser um momento de reencontro consigo mesma, não apenas de adaptação.
+Se essa fase tem trazido mais confusão do que clareza, podemos conversar. Esse período pode ser também um tempo de se conhecer melhor, e não só de se adaptar às mudanças.

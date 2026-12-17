@@ -1,5 +1,5 @@
 ============================================================
-INFORMAÇÕES DO SITE — 2026-12-15 16:53:13
+INFORMAÇÕES DO SITE — 2026-12-17 09:28:02
 ============================================================
 
 >>> SISTEMA
@@ -18,7 +18,7 @@ origin	git@github-cristiane:cristianezabot/cristiane-site.git (fetch)
 origin	git@github-cristiane:cristianezabot/cristiane-site.git (push)
 
 Último commit:
-053fe57 artigo 6
+0df51c3 Terapia de casal em destaque
 
 Branches:
 * main
@@ -31,9 +31,7 @@ languageCode = 'pt-br'
 title = 'Cristiane Zabot - Psicoterapeuta'
 
 [params]
-  seotitle = 'Cristiane Zabot — Psicoterapeuta de Mulheres em Joinville e Online'
-
-
+  seotitle = 'Cristiane Zabot | Terapia de Casal e Individual, em Joinville e Online'
 
 >>> ESTRUTURA DO SITE
 .
@@ -58,7 +56,6 @@ title = 'Cristiane Zabot - Psicoterapeuta'
 ./content/especialidades/depressao.md
 ./content/especialidades/luto.md
 ./content/especialidades/perda-gestacional.md
-./content/especialidades/relacionamento-conjugal.md
 ./content/especialidades/transicoes-de-carreira.md
 ./content/especialidades/traumas-de-infancia.md
 ./content/_index.md
@@ -66,6 +63,7 @@ title = 'Cristiane Zabot - Psicoterapeuta'
 ./content/palestras/cnv-comunicacao-nao-violenta.md
 ./content/palestras/conciliar-trabalho-familia.md
 ./content/palestras/_index.md
+./content/terapia-de-casal.md
 ./data
 ./data/depoimentos.yaml
 ./data/duvidas.yaml
@@ -79,6 +77,7 @@ title = 'Cristiane Zabot - Psicoterapeuta'
 ./layouts/artigos/single.html
 ./layouts/_default
 ./layouts/_default/baseof.html
+./layouts/_default/casal.html
 ./layouts/_default/single.html
 ./layouts/especialidades
 ./layouts/especialidades/single.html
@@ -90,6 +89,7 @@ title = 'Cristiane Zabot - Psicoterapeuta'
 ./layouts/partials/artigos-home.html
 ./layouts/partials/artigos-irmaos.html
 ./layouts/partials/artigos-relacionados.html
+./layouts/partials/casal-home.html
 ./layouts/partials/depoimentos.html
 ./layouts/partials/duvidas.html
 ./layouts/partials/especialidades.html
@@ -108,6 +108,7 @@ title = 'Cristiane Zabot - Psicoterapeuta'
 ./static/favicon.svg
 ./static/img
 ./static/img/cristianezabot.jpg
+./static/img/familia.jpg
 ./static/img/galho.png
 ./static/img/og-cristianezabot.jpg
 ./static/robots.txt
@@ -120,6 +121,7 @@ static/css/style.css
 static/favicon.ico
 static/favicon.svg
 static/img/cristianezabot.jpg
+static/img/familia.jpg
 static/img/galho.png
 static/img/og-cristianezabot.jpg
 static/robots.txt
@@ -149,7 +151,6 @@ DUMP DOS ARQUIVOS
   <div class="grid-artigos">
     {{ range .Pages.ByDate.Reverse }}
     <article class="card-artigo">
-      {{ with .Date }}{{ $m := index (slice "" "janeiro" "fevereiro" "março" "abril" "maio" "junho" "julho" "agosto" "setembro" "outubro" "novembro" "dezembro") (int (.Format "1")) }}<p class="card-artigo-data">{{ $m }} de {{ .Format "2006" }}</p>{{ end }}
       <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
       <p>{{ .Params.descricao }}</p>
       <a class="leia-mais" href="{{ .RelPermalink }}">LEIA MAIS</a>
@@ -172,7 +173,7 @@ DUMP DOS ARQUIVOS
     <h2 class="ficha-nome">Cristiane Zabot</h2>
     <p class="ficha-titulo">Psicoterapeuta</p>
     <p class="ficha-modalidade">ONLINE E PRESENCIAL</p>
-    <a class="btn-cta" href="https://api.whatsapp.com/send?phone=5547996065858&text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener">AGENDAR SESSÃO</a>
+    <a class="btn-cta" href="https://api.whatsapp.com/send?phone=5547996065858&text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20e%20gostaria%20de%20agendar%20uma%20conversa%20inicial." target="_blank" rel="noopener">AGENDAR CONVERSA INICIAL</a>
   </aside>
 
   <article class="conteudo-especialidade">
@@ -182,6 +183,7 @@ DUMP DOS ARQUIVOS
 
     {{ with .Params.especialidade }}
       {{ $esp := site.GetPage (printf "/especialidades/%s" .) }}
+      {{ if eq . "relacionamento-conjugal" }}{{ $esp = site.GetPage "/terapia-de-casal" }}{{ end }}
       {{ with $esp }}
       <div class="artigo-relacionado">
         <p class="relacionado-label">SOBRE ESTE TEMA</p>
@@ -209,7 +211,7 @@ DUMP DOS ARQUIVOS
   <meta name="google-site-verification" content="_wQcsnOH_o6Q1x0sfKUqhn_Ty8YgMiThShAYb1Ap8sw" />
 
   <title>{{ if .Params.seotitle }}{{ .Params.seotitle }}{{ else if .IsHome }}{{ .Site.Params.seotitle | default .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
-  <meta name="description" content="{{ with .Params.descricao }}{{ . }}{{ else }}Psicoterapia para mulheres em Joinville e online. Ansiedade, maternidade, luto, transições de carreira e relacionamento conjugal.{{ end }}">
+  <meta name="description" content="{{ with .Params.descricao }}{{ . }}{{ else }}Terapia de casal e individual, online e presencial em Joinville. Escuta e cuidado para o casamento e para cada etapa da vida.{{ end }}">
   <link rel="canonical" href="{{ .Permalink }}">
 
   <link rel="icon" href="/favicon.ico" sizes="any">
@@ -219,8 +221,8 @@ DUMP DOS ARQUIVOS
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="{{ .Site.Title }}">
-  <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
-  <meta property="og:description" content="{{ with .Params.descricao }}{{ . }}{{ else }}Psicoterapia para mulheres em Joinville e online. Ansiedade, maternidade, luto, transições de carreira e relacionamento conjugal.{{ end }}">
+  <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Params.seotitle }}{{ else }}{{ .Title }}{{ end }}">
+  <meta property="og:description" content="{{ with .Params.descricao }}{{ . }}{{ else }}Terapia de casal e individual, online e presencial em Joinville. Escuta e cuidado para o casamento e para cada etapa da vida.{{ end }}">
   <meta property="og:url" content="{{ .Permalink }}">
   <meta property="og:image" content="{{ .Site.BaseURL }}img/og-cristianezabot.jpg">
   <meta property="og:image:width" content="1200">
@@ -239,7 +241,11 @@ DUMP DOS ARQUIVOS
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "Cristiane Zabot — Psicoterapeuta",
-    "description": "Psicoterapia para mulheres, online e presencial em Joinville.",
+    "description": "Terapia de casal e atendimento individual, online e presencial em Joinville.",
+    "makesOffer": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Terapia de casal", "url": "https://cristianezabot.com.br/terapia-de-casal/" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Psicoterapia individual" } }
+    ],
     "url": "https://cristianezabot.com.br/",
     "image": "https://cristianezabot.com.br/img/cristianezabot.jpg",
     "telephone": "+5547996065858",
@@ -287,6 +293,62 @@ DUMP DOS ARQUIVOS
 </body>
 </html>
 
+--- layouts/_default/casal.html ---
+{{ define "main" }}
+{{ $wa := "https://api.whatsapp.com/send?phone=5547996065858&text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20e%20gostaria%20de%20saber%20sobre%20terapia%20de%20casal." }}
+<div class="secao-full tom-a">
+<section class="pagina-especialidade">
+
+  <aside class="ficha-especialista">
+    <div class="ficha-foto">
+      <img src="/img/cristianezabot.jpg" alt="Cristiane Zabot">
+    </div>
+    <h2 class="ficha-nome">Cristiane Zabot</h2>
+    <p class="ficha-titulo">Psicoterapeuta</p>
+    <p class="ficha-modalidade">{{ .Params.modalidade | default "ONLINE E PRESENCIAL" }}</p>
+    <a class="btn-cta" href="{{ $wa | safeURL }}" target="_blank" rel="noopener">CONVERSAR SOBRE TERAPIA DE CASAL</a>
+  </aside>
+
+  <article class="conteudo-especialidade">
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+
+    {{ $duvidas := where site.Data.duvidas "casal" true }}
+    {{ with $duvidas }}
+    <div class="duvidas-casal">
+      <h3>Dúvidas sobre terapia de casal</h3>
+      {{ range . }}
+      <details class="item-duvida">
+        <summary>{{ .pergunta }}</summary>
+        <p>{{ .resposta | markdownify }}</p>
+      </details>
+      {{ end }}
+    </div>
+    {{ end }}
+
+    {{ $relacionados := where (where site.RegularPages "Section" "artigos") ".Params.especialidade" "relacionamento-conjugal" }}
+    {{ with $relacionados.ByDate.Reverse }}
+    <div class="artigos-relacionados">
+      <p class="relacionado-label">ARTIGOS SOBRE CASAMENTO</p>
+      <ul class="lista-relacionados">
+        {{ range first 4 . }}
+        <li>
+          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+          <p>{{ .Params.descricao }}</p>
+        </li>
+        {{ end }}
+      </ul>
+      <a class="leia-mais" href="/artigos/">TODOS OS ARTIGOS</a>
+    </div>
+    {{ end }}
+
+    <p class="casal-cta-final"><a class="btn-cta" href="{{ $wa | safeURL }}" target="_blank" rel="noopener">AGENDAR CONVERSA INICIAL GRATUITA</a></p>
+  </article>
+
+</section>
+</div>
+{{ end }}
+
 --- layouts/_default/single.html ---
 {{ define "main" }}
 <div class="secao-full tom-a">
@@ -309,7 +371,7 @@ DUMP DOS ARQUIVOS
     <h2 class="ficha-nome">Cristiane Zabot</h2>
     <p class="ficha-titulo">Psicoterapeuta</p>
     <p class="ficha-modalidade">{{ .Params.modalidade | default "ONLINE E PRESENCIAL" }}</p>
-    <a class="btn-cta" href="https://api.whatsapp.com/send?phone=5547996065858&text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener">AGENDAR SESSÃO</a>
+    <a class="btn-cta" href="https://api.whatsapp.com/send?phone=5547996065858&text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20e%20gostaria%20de%20agendar%20uma%20conversa%20inicial." target="_blank" rel="noopener">AGENDAR CONVERSA INICIAL</a>
   </aside>
 
   <article class="conteudo-especialidade">
@@ -326,10 +388,11 @@ DUMP DOS ARQUIVOS
 --- layouts/index.html ---
 {{ define "main" }}
   {{ partial "hero.html" . }}
+  {{ partial "casal-home.html" . }}
   {{ partial "quem-sou.html" . }}
   {{ partial "especialidades.html" . }}
-  {{ partial "artigos-home.html" . }}
   {{ partial "depoimentos.html" . }}
+  {{ partial "artigos-home.html" . }}
   {{ partial "duvidas.html" . }}
 {{ end }}
 
@@ -397,11 +460,10 @@ DUMP DOS ARQUIVOS
 <div class="secao-full tom-b">
 <section id="artigos" class="artigos-home">
   <h2>Artigos</h2>
-  <p class="secao-intro">Textos sobre os temas que acompanho no consultório, escritos para quem está tentando entender o que está vivendo.</p>
+  <p class="secao-intro">Textos sobre casamento e sobre os temas que acompanho no consultório, escritos para quem está tentando entender o que está vivendo.</p>
   <div class="grid-artigos">
     {{ range first 3 . }}
     <article class="card-artigo">
-      {{ with .Date }}{{ $m := index (slice "" "janeiro" "fevereiro" "março" "abril" "maio" "junho" "julho" "agosto" "setembro" "outubro" "novembro" "dezembro") (int (.Format "1")) }}<p class="card-artigo-data">{{ $m }} de {{ .Format "2006" }}</p>{{ end }}
       <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
       <p>{{ .Params.descricao }}</p>
       <a class="leia-mais" href="{{ .RelPermalink }}">LEIA MAIS</a>
@@ -450,6 +512,23 @@ DUMP DOS ARQUIVOS
 </div>
 {{ end }}
 
+--- layouts/partials/casal-home.html ---
+<div class="secao-full tom-b">
+<section id="terapia-de-casal" class="casal-home">
+  <h2>Terapia de Casal</h2>
+  <p class="secao-intro">Casais costumam chegar quando a relação já pesa há algum tempo: discussões, dificuldades de diálogo, distanciamento, crise financeira, exaustão mental e emocional, a chegada dos filhos ou uma perda difícil. A terapia de casal é o espaço para olhar para isso juntos, com alguém que escuta os dois lados sem tomar partido.</p>
+  <ol class="casal-passos">
+    <li><span class="passo-num">1</span><span>Conversa inicial gratuita para diagnóstico</span></li>
+    <li><span class="passo-num">2</span><span>Sessões conjuntas e individuais</span></li>
+  </ol>
+  <p class="casal-modalidade">ONLINE E PRESENCIAL EM JOINVILLE</p>
+  <div class="casal-botoes">
+    <a class="btn-cta" href="https://api.whatsapp.com/send?phone=5547996065858&text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20e%20gostaria%20de%20saber%20sobre%20terapia%20de%20casal." target="_blank" rel="noopener">QUERO CONVERSAR SOBRE TERAPIA DE CASAL</a>
+    <a class="leia-mais" href="/terapia-de-casal/">SAIBA COMO FUNCIONA</a>
+  </div>
+</section>
+</div>
+
 --- layouts/partials/depoimentos.html ---
 <div class="secao-full tom-a">
 <section id="depoimentos" class="depoimentos">
@@ -482,18 +561,36 @@ DUMP DOS ARQUIVOS
 </div>
 
 --- layouts/partials/especialidades.html ---
+{{ $grupos := slice
+  (dict "nome" "EMOÇÕES" "itens" (slice "ansiedade" "depressao" "traumas-de-infancia"))
+  (dict "nome" "MATERNIDADE E FASES DA MULHER" "itens" (slice "crises-na-maternidade" "perda-gestacional" "climaterio-e-menopausa"))
+  (dict "nome" "PERDAS E MUDANÇAS" "itens" (slice "luto" "transicoes-de-carreira"))
+}}
 <div class="secao-full tom-a">
-<section id="como-ajudo" class="especialidades">
-  <h2>Como Posso Te Ajudar</h2>
+<section id="individual" class="especialidades">
+  <h2>Atendimento Individual</h2>
   <p class="secao-intro">Cada mulher chega a mim em um momento diferente da sua história. Nem toda dor tem nome antes de ser dita em voz alta. Estes são alguns dos temas que costumo acompanhar, e que talvez ressoem com o que você está vivendo agora.</p>
+  {{ range $grupos }}
+  <p class="relacionado-label grupo-especialidades">{{ .nome }}</p>
   <div class="grid-especialidades">
-    {{ range (where .Site.RegularPages "Section" "especialidades").ByWeight }}
+    {{ range .itens }}
+    {{ with site.GetPage (printf "/especialidades/%s" .) }}
     <div class="card-especialidade">
       <h3>{{ .Title }}</h3>
       <p>{{ .Params.descricao }}</p>
       <a class="leia-mais" href="{{ .RelPermalink }}">LEIA MAIS</a>
     </div>
     {{ end }}
+    {{ end }}
+  </div>
+  {{ end }}
+  <p class="relacionado-label grupo-especialidades">CASAMENTO</p>
+  <div class="grid-especialidades">
+    <div class="card-especialidade">
+      <h3>Quando o casamento pesa e você vem sozinha</h3>
+      <p>Nem sempre os dois estão prontos para buscar ajuda ao mesmo tempo. O trabalho pode começar com quem chega.</p>
+      <a class="leia-mais" href="/terapia-de-casal/#sozinha">LEIA MAIS</a>
+    </div>
   </div>
 </section>
 </div>
@@ -521,11 +618,12 @@ DUMP DOS ARQUIVOS
   <div class="footer-contato">
     <a href="https://api.whatsapp.com/send?phone=5547996065858" target="_blank" rel="noopener">(47) 99606-5858</a>
     <a href="https://www.instagram.com/cristiane_zabot" target="_blank" rel="noopener">@cristiane_zabot</a>
-    <span>Joinville/SC</span>
+    <span>Atendimento online e presencial em Joinville/SC</span>
   </div>
   <nav class="footer-nav">
+    <a href="/terapia-de-casal/">Terapia de Casal</a>
+    <a href="/#individual">Atendimento Individual</a>
     <a href="/#quem-sou">Quem Sou</a>
-    <a href="/#como-ajudo">Como Posso Te Ajudar</a>
     <a href="/#depoimentos">Depoimentos</a>
     <a href="/#duvidas">Dúvidas</a>
     <a href="/artigos/">Artigos</a>
@@ -538,15 +636,14 @@ DUMP DOS ARQUIVOS
 <header class="site-header">
   <a class="logo" href="/">Cristiane Zabot</a>
   <nav>
+    <a href="/terapia-de-casal/">TERAPIA DE CASAL</a>
+    <a href="/#individual">INDIVIDUAL</a>
     <a href="/#quem-sou">QUEM SOU</a>
-    <a href="/#como-ajudo">COMO POSSO TE AJUDAR</a>
-    <a href="/#depoimentos">DEPOIMENTOS</a>
-    <a href="/#duvidas">DÚVIDAS</a>
     <a href="/artigos/">ARTIGOS</a>
-    <a href="/palestras/">PALESTRAS</a>
+    <a href="/#duvidas">DÚVIDAS</a>
     <a href="https://www.instagram.com/cristiane_zabot" target="_blank" rel="noopener" class="nav-instagram" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
   </nav>
-  <a class="btn-cta" href="https://api.whatsapp.com/send?phone=5547996065858&text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener">AGENDAR SESSÃO</a>
+  <a class="btn-cta" href="https://api.whatsapp.com/send?phone=5547996065858&text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20e%20gostaria%20de%20agendar%20uma%20conversa%20inicial." target="_blank" rel="noopener">AGENDAR CONVERSA INICIAL</a>
 </header>
 
 --- layouts/partials/hero.html ---
@@ -555,9 +652,12 @@ DUMP DOS ARQUIVOS
   <img class="galho-decorativo" src="/img/galho.png" alt="" aria-hidden="true">
   <div class="hero-texto">
     <p class="kicker">PSICOTERAPEUTA</p>
-    <h1>Unidade interior para viver com paz e harmonia</h1>
-    <p class="hero-sub">Presença, escuta e cuidado para cada etapa da sua história</p>
-    <a class="btn-cta" href="https://api.whatsapp.com/send?phone=5547996065858&text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener">AGENDAR SESSÃO</a>
+    <h1>Terapia de Casal e Atendimento Individual</h1>
+    <p class="hero-sub">Escuta e cuidado para o casamento e para cada etapa da sua história. Online e presencial em Joinville.</p>
+    <div class="hero-botoes">
+      <a class="btn-cta" href="/terapia-de-casal/">TERAPIA DE CASAL</a>
+      <a class="btn-cta btn-secundario" href="/#individual">ATENDIMENTO INDIVIDUAL</a>
+    </div>
   </div>
   <div class="hero-foto">
     <img src="/img/cristianezabot.jpg" alt="Cristiane Zabot">
@@ -570,9 +670,15 @@ DUMP DOS ARQUIVOS
 <section id="quem-sou" class="quem-sou">
   <h2>Quem Sou</h2>
   <div class="quem-sou-conteudo">
-    <p>Psicoterapeuta, com formação em Psicologia Familiar. Combino Terapia Cognitivo-Comportamental e Logoterapia num processo de escuta para compreender e ajudar mulheres em sua totalidade.</p>
-    <p>Sou casada há 20 anos e mãe de 8 filhos. Antes de chegar à terapia, minha trajetória profissional começou pelo jornalismo. O que me trouxe até aqui foi sempre o mesmo interesse: entender profundamente a história de cada pessoa.</p>
-    <p class="assinatura-secao">Cristiane Zabot — Psicoterapeuta</p>
+    <p>Psicoterapeuta, com formação em Psicologia Familiar. Acompanho casais que querem reencontrar o caminho um do outro e mulheres que atravessam momentos de crise ou transição. Combino Terapia Cognitivo-Comportamental e Logoterapia num processo de escuta sincera.</p>
+    <p>Sou casada há 20 anos e mãe de 8 filhos. Conheço por dentro o que é construir um casamento e uma família ao longo do tempo.</p>
+    <figure class="quem-sou-foto">
+      <img src="/img/familia.jpg" alt="Cristiane Zabot com a família" loading="lazy">
+    </figure>
+    <p>Antes de chegar à terapia, minha trajetória profissional começou pelo jornalismo. O que me trouxe até aqui foi sempre o mesmo interesse: escutar com atenção e entender profundamente a história de cada pessoa.</p>
+    <p class="quem-sou-formacao">Jornalismo · Pós-graduação em Fotografia · Psicologia Familiar</p>
+    <p><a class="leia-mais" href="/palestras/">VER PALESTRAS</a></p>
+    <p class="assinatura-secao">Cristiane Zabot, Psicoterapeuta</p>
   </div>
 </section>
 </div>
@@ -1053,8 +1159,8 @@ Compreender o que está acontecendo não resolve tudo de imediato, mas muda a re
 --- content/artigos/_index.md ---
 ---
 title: "Artigos"
-seotitle: "Artigos sobre Psicoterapia para Mulheres — Cristiane Zabot"
-descricao: "Textos sobre ansiedade, maternidade, luto, relacionamento e transições de vida, escritos por Cristiane Zabot, Psicoterapeuta."
+seotitle: "Artigos sobre Casamento e Vida Emocional | Cristiane Zabot"
+descricao: "Textos sobre casamento, ansiedade, maternidade, luto e transições de vida, escritos por Cristiane Zabot, Psicoterapeuta."
 ---
 
 --- content/especialidades/ansiedade.md ---
@@ -1260,39 +1366,6 @@ Ofereço um espaço para que essa dor seja dita em voz alta, sem pressa e sem ju
 
 Se você viveu uma perda gestacional e sente que ainda carrega essa dor sem ter tido espaço para elaborá-la, estou aqui para te acompanhar nesse processo.
 
---- content/especialidades/relacionamento-conjugal.md ---
----
-title: "Relacionamento Conjugal"
-seotitle: "Terapia de Casal em Joinville e Online"
-descricao: "Distanciamento afetivo entre o casal que se instala aos poucos, mesmo sem conflitos abertos."
-modalidade: "ONLINE E PRESENCIAL"
-weight: 5
----
-
-## Relacionamento Conjugal: quando o casamento pede um novo olhar
-
-Todo casamento passa por fases de distanciamento. O problema não é a existência delas, mas o que se faz quando percebemos que a conexão de antes já não está mais ali. Muitos casais convivem anos sem conflitos abertos, mas também sem intimidade real, o que é, de outra forma, igualmente doloroso.
-
-As crises conjugais costumam vir acompanhadas de um sentimento de solidão dentro da própria relação, algo difícil de nomear e, por isso, difícil de resolver sozinha.
-
-### Quando o distanciamento vira uma crise
-
-Alguns sinais pedem atenção quando se tornam constantes:
-
-- Diálogos que giram só em torno de tarefas práticas do dia a dia
-- Sensação de solidão mesmo estando junto
-- Discussões repetitivas que nunca chegam a uma resolução real
-- Perda de vontade de compartilhar o que se sente
-- Comparação frequente com o início do relacionamento
-
-### O que costumo trabalhar em terapia
-
-No acompanhamento individual ou em casal, busco ajudar a entender o que mudou, o que ficou represado e o que ainda pode ser reconstruído. A meta não é voltar ao início da relação, mas construir uma nova forma de estar junto, mais consciente e mais verdadeira.
-
-### Se isso soa familiar
-
-Se você sente que seu casamento está funcionando por hábito, mas não por escolha, vale a pena conversar sobre isso antes que o distanciamento se torne definitivo.
-
 --- content/especialidades/transicoes-de-carreira.md ---
 ---
 title: "Transições de Carreira"
@@ -1393,6 +1466,54 @@ Nesta palestra trato do desafio, tantas vezes vivido pelas mulheres, de concilia
 title: "Palestras"
 ---
 
+--- content/terapia-de-casal.md ---
+---
+title: "Terapia de Casal"
+seotitle: "Terapia de Casal em Joinville e Online | Cristiane Zabot"
+descricao: "Terapia de casal online e presencial em Joinville, para casais que sentem que a relação se perdeu no caminho e querem voltar a se encontrar."
+modalidade: "ONLINE E PRESENCIAL"
+layout: "casal"
+aliases:
+  - /especialidades/relacionamento-conjugal/
+---
+
+## Para o casal que quer voltar a se encontrar
+
+Nenhum casal chega à terapia de um dia para o outro. Antes, costuma haver meses, às vezes anos, de conversas que terminam mal, de silêncios que pesam mais do que as brigas, de uma sensação de que cada um está sozinho dentro da mesma casa.
+
+A terapia de casal é o espaço onde os dois podem olhar para isso juntos, com alguém de fora que escuta os dois lados sem tomar partido. A meta não é voltar ao início da relação, mas construir uma nova forma de estar junto, mais consciente e mais verdadeira.
+
+### Quando vale procurar ajuda
+
+- Discussões frequentes, que terminam sem resolução
+- Dificuldades de diálogo: conversar ficou difícil, ou toda conversa vira acusação
+- Distanciamento afetivo, mesmo sem conflitos abertos
+- Crise financeira que passou a pesar sobre a relação
+- Exaustão mental e emocional que deixou pouco espaço para o casal
+- A chegada dos filhos e a mudança de papéis dentro de casa
+- Uma perda difícil, vivida por cada um de um jeito
+- A sensação de que o casamento funciona por hábito, e não por escolha
+
+### Como funciona
+
+1. **Conversa inicial gratuita para diagnóstico.** Uma conversa de 10 a 15 minutos para entender o momento de vocês e o que esperam da terapia.
+2. **Sessões conjuntas e individuais.** O acompanhamento combina sessões com os dois juntos e sessões individuais com cada um. A sessão conjunta dura de 1h15 a 1h30, e as individuais, de 50 minutos a 1 hora.
+3. **Frequência semanal**, online ou presencial em Joinville.
+
+### Como trabalho com casais
+
+Tenho formação em Psicologia Familiar e combino Terapia Cognitivo-Comportamental, Logoterapia e Comunicação Não-Violenta. Na prática, isso significa ajudar cada um a entender o que sente e o que precisa, e a encontrar uma forma de dizer isso ao outro sem que a conversa vire ataque. Sobre a Comunicação Não-Violenta, você pode assistir à [palestra que apresentei sobre o tema](/palestras/cnv-comunicacao-nao-violenta/).
+
+Sou casada há 20 anos e mãe de 8 filhos. Isso não me dá respostas prontas para nenhum casal, mas me dá um conhecimento por dentro do que é construir uma família ao longo do tempo.
+
+### E se só um de nós quiser vir? {#sozinha}
+
+É muito comum que uma pessoa sinta o peso da relação antes da outra, ou que o outro ainda não esteja pronto para buscar ajuda. Isso não impede o trabalho. No atendimento individual, é possível entender o próprio lugar na relação, o que está ao seu alcance mudar e como abrir espaço para uma conversa diferente em casa.
+
+### Se isso soa familiar
+
+Se vocês sentem que a relação se perdeu no caminho, uma primeira conversa pode ajudar a entender por onde recomeçar.
+
 ### SCRIPT DE DEPLOY ###
 
 --- atualiza ---
@@ -1407,12 +1528,12 @@ rm -rf public \
   Pages            | 27  
   Paginator pages  |  0  
   Non-page files   |  0  
-  Static files     |  9  
+  Static files     | 10  
   Processed images |  0  
-  Aliases          |  0  
+  Aliases          |  1  
   Cleaned          |  0  
 
-Total in 49 ms
+Total in 33 ms
 
 ============================================================
 Arquivo gerado em: /home/zabot/cristiane/site/site_info.txt

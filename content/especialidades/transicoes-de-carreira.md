@@ -1,20 +1,20 @@
 ---
 title: "Transições de Carreira"
-seotitle: "Terapia para Transição de Carreira Feminina — Online"
-descricao: "Momento de inquietação profissional em que o caminho atual já não faz mais sentido."
+seotitle: "Terapia para Transição de Carreira Feminina | Online"
+descricao: "Um momento de inquietação profissional, em que o trabalho atual deixou de ter sentido para você."
 modalidade: "ONLINE E PRESENCIAL"
 weight: 4
 ---
 
-## Transições de Carreira: quando o caminho profissional pede uma pausa para pensar
+## Transições de Carreira: quando é hora de repensar o trabalho
 
-Mudanças de carreira raramente acontecem só no papel. Antes de qualquer decisão prática, existe geralmente uma inquietação interna: a sensação de que o trabalho atual já não faz mais sentido, ou o medo de que uma escolha diferente signifique recomeçar do zero.
+Mudanças de carreira raramente acontecem só no papel. Antes de qualquer decisão prática, costuma haver uma inquietação, a sensação de que o trabalho atual já não tem sentido ou o medo de que uma escolha diferente signifique recomeçar do zero.
 
-Para muitas mulheres, essa transição vem acompanhada de perguntas mais profundas sobre identidade: quem sou eu fora dessa função, desse cargo, dessa rotina que conheço tão bem.
+Para muitas mulheres, essa transição traz perguntas sobre identidade, sobre quem elas são fora daquela função, daquele cargo e daquela rotina que conhecem tão bem.
 
 ### Quando a inquietação vira uma crise
 
-Alguns sinais indicam que essa transição já está pedindo decisão, e não apenas reflexão:
+Alguns sinais indicam que essa transição já pede uma decisão, e não apenas reflexão:
 
 - Sensação de estagnação, mesmo em posições de sucesso aparente
 - Dificuldade de imaginar os próximos anos na mesma direção atual
@@ -24,8 +24,8 @@ Alguns sinais indicam que essa transição já está pedindo decisão, e não ap
 
 ### O que costumo trabalhar em terapia
 
-Na escuta, ajudo a separar o que é medo do que é, de fato, um chamado para mudar. Trabalhamos para entender os valores que essa mulher quer que guiem sua próxima fase profissional, para que a decisão venha de dentro, e não apenas da pressão externa ou do cansaço do momento.
+Na terapia, ajudo a separar o que é medo do que é, de fato, vontade de mudar. Procuramos entender os valores que você quer que orientem a próxima fase profissional, para que a decisão venha de você, e não só da pressão de fora ou do cansaço do momento.
 
 ### Se isso soa familiar
 
-Se você sente que chegou a um ponto de virada profissional e não sabe bem por onde começar, esse pode ser o momento certo para pensar nisso com calma e acompanhamento.
+Se você sente que chegou a um ponto de virada profissional e não sabe por onde começar, pode ser um bom momento para pensar nisso com calma e com acompanhamento.

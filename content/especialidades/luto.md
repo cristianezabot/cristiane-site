@@ -6,11 +6,11 @@ modalidade: "ONLINE E PRESENCIAL"
 weight: 7
 ---
 
-## Luto: quando a dor da perda pede um espaço para ser vivida
+## Luto: quando a perda precisa de tempo para ser vivida
 
-O luto é uma experiência universal, mas nunca é igual de uma pessoa para outra. Perder alguém importante muda a forma como enxergamos o mundo, e é natural que esse processo leve tempo, envolva altos e baixos, e não siga uma ordem previsível.
+O luto é uma experiência universal, mas nunca é igual de uma pessoa para outra. Perder alguém importante muda a forma como você vê o mundo, e é natural que esse processo leve tempo, tenha altos e baixos e não siga uma ordem previsível.
 
-Muitas vezes, a pressão para "seguir em frente" rapidamente impede que o luto seja realmente vivido, empurrando a dor para dentro, onde ela continua presente, mesmo que escondida.
+Muitas vezes, a pressão para "seguir em frente" depressa faz a pessoa guardar a dor em vez de vivê-la, e essa dor continua ali, mesmo escondida.
 
 ### Sinais de que o luto precisa de mais atenção
 
@@ -22,8 +22,8 @@ Muitas vezes, a pressão para "seguir em frente" rapidamente impede que o luto s
 
 ### O que costumo trabalhar em terapia
 
-Acompanho esse processo respeitando o tempo de cada pessoa, ajudando a encontrar um lugar para essa perda que não seja nem o esquecimento nem a paralisia. O objetivo não é deixar de sentir a falta, mas aprender a seguir vivendo com ela.
+Acompanho esse processo respeitando o tempo de cada pessoa e ajudando a encontrar um lugar para a perda, sem esquecimento e sem paralisia. O objetivo é aprender a seguir vivendo com a falta, e não deixar de senti-la.
 
 ### Se isso soa familiar
 
-Se você está enfrentando uma perda e sente que precisa de um espaço para elaborar essa dor com mais cuidado, esse acompanhamento pode te fazer bem.
+Se você está vivendo uma perda e sente que precisa de acompanhamento para lidar com essa dor com mais cuidado, podemos conversar.

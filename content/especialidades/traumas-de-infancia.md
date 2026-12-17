@@ -1,16 +1,16 @@
 ---
 title: "Traumas de Infância"
 seotitle: "Terapia para Traumas de Infância em Mulheres"
-descricao: "Vivências antigas não resolvidas que ainda influenciam padrões emocionais na vida adulta."
+descricao: "Experiências antigas, nunca resolvidas, que ainda influenciam o jeito de sentir e de reagir na vida adulta."
 modalidade: "ONLINE E PRESENCIAL"
 weight: 9
 ---
 
 ## Traumas de Infância: quando o passado ainda influencia o presente
 
-Muitas dificuldades emocionais na vida adulta têm raízes em experiências vividas na infância, mesmo quando a pessoa não faz essa ligação de forma consciente. Padrões de relacionamento, autoestima e reações emocionais intensas costumam ter origem em vivências antigas que nunca foram totalmente compreendidas.
+Muitas dificuldades emocionais da vida adulta têm origem em experiências da infância, mesmo quando a pessoa não faz essa ligação. O jeito de se relacionar, a autoestima e certas reações intensas costumam vir de vivências antigas que nunca foram bem compreendidas.
 
-Reconhecer essa ligação não é sobre culpar o passado, mas sobre entender de onde vêm certos padrões, para poder finalmente mudá-los.
+Reconhecer essa ligação não significa culpar o passado. Serve para entender de onde vêm certos padrões e, assim, conseguir mudá-los.
 
 ### Sinais de que um trauma de infância ainda pede atenção
 
@@ -22,8 +22,8 @@ Reconhecer essa ligação não é sobre culpar o passado, mas sobre entender de 
 
 ### O que costumo trabalhar em terapia
 
-Na escuta, buscamos compreender essas origens com cuidado e sem pressa, permitindo que essa mulher entenda seus próprios padrões e construa novas formas de reagir ao presente, mais livres do peso do passado.
+Na terapia, procuramos compreender essas origens com cuidado e sem pressa, para que você entenda seus próprios padrões e encontre outras formas de reagir ao que acontece hoje, com menos peso do passado.
 
 ### Se isso soa familiar
 
-Se você percebe que reações antigas ainda guiam suas escolhas hoje, esse pode ser o momento de compreender essas raízes e começar a se libertar delas.
+Se você percebe que reações antigas ainda orientam suas escolhas, pode ser o momento de compreender de onde elas vêm e começar a mudá-las.
